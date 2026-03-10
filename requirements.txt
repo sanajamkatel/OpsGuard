@@ -1,0 +1,2 @@
+# No external dependencies required for OpsGuard
+# Uses only Python standard library (json, enum, typing)
